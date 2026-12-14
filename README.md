@@ -8,9 +8,13 @@ Use more than one Claude account. When one hits its limit, your session continue
 
 ## Install
 
-macOS or Linux, with Go and [Claude Code](https://code.claude.com) installed.
+macOS or Linux, with [Claude Code](https://code.claude.com) installed.
 
-    go install .        # puts dulaude in $(go env GOPATH)/bin
+    curl -fsSL https://dulaude.arjunaditya.xyz | sh
+
+or
+
+    npm install -g dulaude
 
 ## Use
 

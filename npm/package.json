@@ -1,0 +1,13 @@
+{
+  "name": "dulaude",
+  "version": "0.1.0",
+  "description": "Use more than one Claude account: when one hits its limit, the session continues on the next.",
+  "license": "MIT",
+  "author": "Arjun Aditya",
+  "repository": { "type": "git", "url": "git+https://github.com/nermalcat69/dulaude.git" },
+  "homepage": "https://github.com/nermalcat69/dulaude#readme",
+  "bin": { "dulaude": "dulaude.sh" },
+  "files": ["dulaude.sh", "bin"],
+  "os": ["darwin", "linux"],
+  "cpu": ["arm64", "x64"]
+}

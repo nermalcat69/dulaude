@@ -1,0 +1,8 @@
+{
+  "name": "dulaude",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "rules": [{ "type": "Text", "globs": ["**/*.sh"], "fallthrough": true }],
+  "routes": [{ "pattern": "dulaude.arjunaditya.xyz", "custom_domain": true }]
+}
